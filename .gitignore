@@ -1,0 +1,7 @@
+.next/
+.next-build/
+node_modules/
+out/
+coverage/
+.env*
+!.env.example
